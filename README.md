@@ -34,7 +34,7 @@ cd ai-rules
 
 ### 2. Set up your tools
 
-The installers create symbolic links at the three CLI paths below. **Back up or merge any existing rules before running a script.** Both scripts can replace files at those paths. If you use a custom configuration directory, set up the corresponding link there manually.
+The installers create symbolic links at the three CLI paths below. Before replacing an existing rule, they move it to a uniquely named backup next to the original, such as `CLAUDE.md.backup.A1b2C3d4`. The script prints each backup path and skips links that already point to this checkout. If you use a custom configuration directory, set up the corresponding link there manually.
 
 | Tool | Global rule location | Setup |
 | --- | --- | --- |
