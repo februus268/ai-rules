@@ -2,15 +2,15 @@
 
 A shared set of software engineering rules for AI coding agents, with stack-specific templates for backend and full-stack projects.
 
-**Claude Code · Gemini CLI · Codex CLI · Cursor · Windsurf**
+**Claude Code** ![](assets/readme/divider.svg) **Gemini CLI** ![](assets/readme/divider.svg) **Codex CLI** ![](assets/readme/divider.svg) **Cursor** ![](assets/readme/divider.svg) **Windsurf**
 
-📌 [Core rules](#core-rules) · 🚀 [Quick start](#quick-start) · 🧩 [Project templates](#project-templates) · 🔄 [Updating rules](#updating-rules)
+[![Core rules](assets/readme/nav-core-rules.svg)](#core-rules) ![](assets/readme/nav-divider.svg) [![Quick start](assets/readme/nav-quick-start.svg)](#quick-start) ![](assets/readme/nav-divider.svg) [![Project templates](assets/readme/nav-project-templates.svg)](#project-templates) ![](assets/readme/nav-divider.svg) [![Updating rules](assets/readme/nav-updating-rules.svg)](#updating-rules)
 
 <a name="core-rules"></a>
 
 ## 🧭 Core rules
 
-[AGENTS.md](AGENTS.md) is the source for rules shared across projects.
+[![AGENTS.md](assets/readme/link-agents.svg)](AGENTS.md) is the source for rules shared across projects.
 
 | Principle | What the agent should do |
 | --- | --- |
@@ -38,9 +38,9 @@ The installers create symbolic links at the three CLI paths below. Before replac
 
 | Tool | Global rule location | Setup |
 | --- | --- | --- |
-| Claude Code | `~/.claude/CLAUDE.md` | Installer · [Claude Code docs](https://code.claude.com/docs/en/memory) |
-| Gemini CLI | `~/.gemini/GEMINI.md` | Installer · [Gemini CLI docs](https://geminicli.com/docs/cli/gemini-md/) |
-| Codex CLI | `~/.codex/AGENTS.md` | Installer · [Codex docs](https://learn.chatgpt.com/docs/agent-configuration/agents-md) |
+| Claude Code | `~/.claude/CLAUDE.md` | Installer ![](assets/readme/divider.svg) [![Claude Code docs](assets/readme/link-claude-docs.svg)](https://code.claude.com/docs/en/memory) |
+| Gemini CLI | `~/.gemini/GEMINI.md` | Installer ![](assets/readme/divider.svg) [![Gemini CLI docs](assets/readme/link-gemini-docs.svg)](https://geminicli.com/docs/cli/gemini-md/) |
+| Codex CLI | `~/.codex/AGENTS.md` | Installer ![](assets/readme/divider.svg) [![Codex docs](assets/readme/link-codex-docs.svg)](https://learn.chatgpt.com/docs/agent-configuration/agents-md) |
 | Cursor | **User Rules** in Settings, where available | Copy the shared rules into the editor or merge them with your existing rules. |
 | Windsurf | **Global Rules** in Cascade | Copy the shared rules into the editor or merge them with your existing rules. |
 
@@ -60,35 +60,36 @@ bash install.sh
 
 ### 3. Confirm the rules loaded
 
-Open a new session. In Claude Code, use `/context all`. In Gemini CLI, use `/memory show`. In Codex, ask the agent to list the instruction files it loaded. [Claude Code docs](https://code.claude.com/docs/en/memory) · [Gemini CLI docs](https://geminicli.com/docs/cli/gemini-md/) · [Codex docs](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+Open a new session. In Claude Code, use `/context all`. In Gemini CLI, use `/memory show`. In Codex, ask the agent to list the instruction files it loaded. [![Claude Code docs](assets/readme/link-claude-docs.svg)](https://code.claude.com/docs/en/memory) ![](assets/readme/divider.svg) [![Gemini CLI docs](assets/readme/link-gemini-docs.svg)](https://geminicli.com/docs/cli/gemini-md/) ![](assets/readme/divider.svg) [![Codex docs](assets/readme/link-codex-docs.svg)](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
 
 <a name="project-templates"></a>
 
 ## 🧩 Project templates
 
-Pick a template from [`stacks/`](stacks/) and adapt it to the project’s directory layout, authentication, and verification commands. Save the result at the project root as `AGENTS.md` for Codex, `CLAUDE.md` for Claude Code, or `GEMINI.md` for Gemini CLI. For editor-based agents, use the editor’s project rules. [Codex docs](https://learn.chatgpt.com/docs/agent-configuration/agents-md) · [Claude Code docs](https://code.claude.com/docs/en/memory) · [Gemini CLI docs](https://geminicli.com/docs/cli/gemini-md/)
+Pick a template from [![stacks/](assets/readme/link-stacks.svg)](stacks/) and adapt it to the project’s directory layout, authentication, and verification commands. Save the result at the project root as `AGENTS.md` for Codex, `CLAUDE.md` for Claude Code, or `GEMINI.md` for Gemini CLI. For editor-based agents, use the editor’s project rules. [![Codex docs](assets/readme/link-codex-docs.svg)](https://learn.chatgpt.com/docs/agent-configuration/agents-md) ![](assets/readme/divider.svg) [![Claude Code docs](assets/readme/link-claude-docs.svg)](https://code.claude.com/docs/en/memory) ![](assets/readme/divider.svg) [![Gemini CLI docs](assets/readme/link-gemini-docs.svg)](https://geminicli.com/docs/cli/gemini-md/)
 
 | Template | Topics covered |
 | --- | --- |
-| ⚛️ [Next.js + Supabase](stacks/nextjs-supabase.md) | App Router, Server Actions, Supabase Auth, RLS, and environment variables |
-| 🐍 [FastAPI + Python](stacks/fastapi-python.md) | Pydantic schemas, dependency-based authentication, SQLAlchemy, and async I/O |
-| 🧱 [NestJS + Prisma](stacks/nestjs-prisma.md) | Controllers, services, repositories, guards, and DTO validation |
-| 🟢 [Express + Node.js](stacks/express-nodejs.md) | Routes, middleware, Zod validation, and centralized error handling |
+| ⚛️ [![Next.js + Supabase](assets/readme/link-nextjs.svg)](stacks/nextjs-supabase.md) | App Router, Server Actions, Supabase Auth, RLS, and environment variables |
+| 🐍 [![FastAPI + Python](assets/readme/link-fastapi.svg)](stacks/fastapi-python.md) | Pydantic schemas, dependency-based authentication, SQLAlchemy, and async I/O |
+| 🧱 [![NestJS + Prisma](assets/readme/link-nestjs.svg)](stacks/nestjs-prisma.md) | Controllers, services, repositories, guards, and DTO validation |
+| 🟢 [![Express + Node.js](assets/readme/link-express.svg)](stacks/express-nodejs.md) | Routes, middleware, Zod validation, and centralized error handling |
 
 <a name="updating-rules"></a>
 
 ## 🔄 Updating rules
 
-- **Shared rules** · Edit the source file in your checkout. Linked CLI files pick up the change when the tools reload their instructions.
-- **Rules pasted into an editor** · Update the copy in the editor’s rule settings.
-- **Project rules** · Update and commit them with the project when its conventions, directories, or commands change.
+- **Shared rules** ![](assets/readme/divider.svg) Edit the source file in your checkout. Linked CLI files pick up the change when the tools reload their instructions.
+- **Rules pasted into an editor** ![](assets/readme/divider.svg) Update the copy in the editor’s rule settings.
+- **Project rules** ![](assets/readme/divider.svg) Update and commit them with the project when its conventions, directories, or commands change.
 
 ## 📂 Repository layout
 
 ```text
 ai-rules/
-├── AGENTS.md   # Shared engineering rules
-├── stacks/    # Four project rule templates
+├── AGENTS.md      # Shared engineering rules
+├── stacks/        # Four project rule templates
+├── assets/readme/ # Navigation and link graphics
 ├── install.ps1
 ├── install.sh
 └── README.md

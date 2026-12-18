@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="16" viewBox="0 0 130 16">
+  <style>
+    text { fill: #4a80ca; }
+    @media (prefers-color-scheme: dark) { text { fill: #85baff; } }
+  </style>
+  <text x="0" y="13" font-family="system-ui, Segoe UI, sans-serif" font-size="14" font-weight="600">Claude Code docs</text>
+</svg>
