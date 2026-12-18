@@ -11,13 +11,13 @@
 ## 2. Non-Negotiable Security Rules
 - **Secrets:** Never hardcode API keys, tokens, passwords, or connection strings. Secret env vars must stay strictly on the server side and never leak to client bundles or logs.
 - **Auth & Authorization:** Every endpoint reading sensitive data or mutating state must authenticate the caller and verify resource ownership (`userId` / `orgId`) before accessing data.
-- **Input & Query Safety:** Validate and sanitize 100% of external inputs at the boundary. Use parameterized queries or standard ORM methods; never concatenate raw SQL strings.
+- **Input & Query Safety** requires validating all external inputs at the boundary against the expected type, format, and constraints. Normalize or sanitize values where the receiving context requires it. Use parameterized queries or standard ORM methods. Never concatenate raw SQL strings.
 - **Error Handling & Logging:** Never expose stack traces, internal paths, or raw database errors in HTTP responses. Never log sensitive user data (tokens, passwords, PII).
 
 ## 3. Research & Reuse Before Building
 - **When to trigger:** Before implementing unfamiliar, complex, or infrastructure-level features (e.g., auth, rate limiting, file uploads, background queues, real-time sync), research established open-source solutions on GitHub first instead of reinventing the wheel.
-- **Comparison Gate:** Briefly compare 2–3 well-maintained options covering architecture fit, maintenance status, license compatibility (prefer MIT, Apache-2.0, BSD; flag GPL/AGPL), and trade-offs.
-- **Approval Gate:** Recommend the best-fit option (or a minimal custom solution if libraries are overkill) and wait for confirmation before installing packages or writing code.
+- **Comparison Gate:** Briefly compare 2â€“3 well-maintained options covering architecture fit, maintenance status, license compatibility (prefer MIT, Apache-2.0, BSD; flag GPL/AGPL), and trade-offs.
+- **Approval Gate** applies to features that meet the research trigger above. Recommend the best-fit option or a minimal custom solution if libraries are overkill. Wait for confirmation before installing packages or implementing the feature.
 
 ## 4. Code Quality, Testing & Git Hygiene
 - **Scope Discipline:** Keep changes minimal, atomic, and strictly scoped to the task. Do not refactor unrelated files or install dependencies without permission.
